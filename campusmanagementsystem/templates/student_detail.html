@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ student.first_name }} {{ student.last_name }}{% endblock %}
+
+{% block content %}
+    <div class="row">
+        <div class="col-lg-8 mx-auto">
+            <article>
+                <header class="student-header">
+                    <h1 class="student-title">
+                        {{ student.first_name }} {{ student.last_name }}
+                    </h1>
+                    <div class="student-meta">
+                        <i class="bi bi-person-circle"></i>
+                        Student Number: <strong>{{ student.student_number }}</strong>
+
+                        | <i class="bi bi-envelope"></i>
+                        {{ student.email }}
+                    </div>
+                </header>
+                <div class="student-content">
+                    <h3>Personal Information</h3>
+
+                    <p>
+                        <i class="bi bi-telephone"></i>
+                        Phone: {{ student.phone|default:"Not provided" }}
+                    </p>
+
+                    <p>
+                        <i class="bi bi-person-check"></i>
+                        Status: {{ student.get_status_display }}
+                    </p>
+
+                    <p>
+                        <i class="bi bi-calendar3"></i>
+                        Registered: {{ student.created_date|date:"F d, Y" }}
+                    </p>
+                </div>
+                <div class="student-footer">
+                    <a href="{% url 'campusmanagementsystem:student_list' %}" class="back-link">
+                        <i class="bi bi-arrow-left"></i> 
+                    </a>
+                </div>
+
+            </article>
+        </div>
+    </div>
+{% endblock %}

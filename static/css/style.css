@@ -1,0 +1,177 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    line-height: 1.6;
+    color: #212529;
+    background-color: #f8f9fa;
+}
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+header .navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white !important;
+}
+header .nav-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+header .nav-link:hover {
+    color: white !important;
+}
+main {
+    min-height: 70vh;
+    background-color: white;
+    padding: 2rem 0;
+}
+footer {
+    background-color: #343a40;
+    color: #adb5bd;
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+footer p {
+    margin: 0;
+}
+.hero-section {
+    text-align: center;
+    padding: 3rem 0;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 0.5rem;
+    margin-bottom: 2rem;
+}
+.hero-section h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+.hero-section p {
+    font-size: 1.3rem;
+}
+.dashboard-card {
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    background: white;
+    transition: all 0.3s ease;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+.dashboard-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transform: translateY(-2px);
+}
+.dashboard-card h3 {
+    margin-bottom: 0.75rem;
+    color: #212529;
+}
+.student-card {
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    background: white;
+    transition: all 0.3s ease;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+.student-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transform: translateY(-2px);
+}
+.student-card h3 {
+    margin-bottom: 0.75rem;
+}
+.student-meta {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+.department-badge {
+    display: inline-block;
+    background: #0d6efd;
+    color: white;
+    padding: 0.35rem 0.75rem;
+    border-radius: 0.25rem;
+    font-size: 0.85rem;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+.course-badge {
+    display: inline-block;
+    background: #6c757d;
+    color: white;
+    padding: 0.35rem 0.75rem;
+    border-radius: 0.25rem;
+    font-size: 0.85rem;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+.form-control {
+    padding: 0.75rem;
+    height: auto;
+    font-size: 1rem;
+}
+.btn {
+    font-size: 0.9rem;
+}
+.empty-state {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: #f8f9fa;
+    border-radius: 0.5rem;
+    margin-top: 2rem;
+}
+.empty-state p {
+    font-size: 1.2rem;
+    color: #6c757d;
+    margin: 0;
+}
+.status-active {
+    color: #198754;
+    font-weight: 600;
+}
+.status-graduated {
+    color: #0d6efd;
+    font-weight: 600;
+}
+.status-suspended {
+    color: #dc3545;
+    font-weight: 600;
+}
+.section-title {
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #212529;
+}
+@media (max-width: 768px) {
+    .hero-section h2 {
+        font-size: 2rem;
+    }
+
+    .hero-section p {
+        font-size: 1.1rem;
+    }
+
+    .student-card {
+        padding: 1rem;
+    }
+}
+
+.text-gradient {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
