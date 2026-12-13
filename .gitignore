@@ -1,0 +1,7 @@
+venv/
+camous_env/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+staticfiles/
